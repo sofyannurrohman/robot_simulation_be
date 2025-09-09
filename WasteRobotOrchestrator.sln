@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WasteRobotOrchestrator.Api", "WasteRobotOrchestrator.Api\WasteRobotOrchestrator.Api.csproj", "{118C86B3-1DC3-4C36-827F-4C57B459B83C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WasteRobotOrchestrator.Domain", "WasteRobotOrchestrator.Domain\WasteRobotOrchestrator.Domain.csproj", "{76D421FA-77EB-475C-B3E1-F8143DA22FB3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WasteRobotOrchestrator.Application", "WasteRobotOrchestrator.Application\WasteRobotOrchestrator.Application.csproj", "{6F8B43CF-CB71-4E8E-9E65-7B88AC0C69AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WasteRobotOrchestrator.Infrastructure", "WasteRobotOrchestrator.Infrastructure\WasteRobotOrchestrator.Infrastructure.csproj", "{D44069DB-1836-4077-98DF-ED54B8EAB797}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WasteRobotOrchestrator.Tests", "WasteRobotOrchestrator.Tests\WasteRobotOrchestrator.Tests.csproj", "{4421AE51-4C6B-43BD-9FCE-135A8870F9AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{118C86B3-1DC3-4C36-827F-4C57B459B83C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{118C86B3-1DC3-4C36-827F-4C57B459B83C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{118C86B3-1DC3-4C36-827F-4C57B459B83C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{118C86B3-1DC3-4C36-827F-4C57B459B83C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76D421FA-77EB-475C-B3E1-F8143DA22FB3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76D421FA-77EB-475C-B3E1-F8143DA22FB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76D421FA-77EB-475C-B3E1-F8143DA22FB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76D421FA-77EB-475C-B3E1-F8143DA22FB3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F8B43CF-CB71-4E8E-9E65-7B88AC0C69AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F8B43CF-CB71-4E8E-9E65-7B88AC0C69AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F8B43CF-CB71-4E8E-9E65-7B88AC0C69AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F8B43CF-CB71-4E8E-9E65-7B88AC0C69AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D44069DB-1836-4077-98DF-ED54B8EAB797}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D44069DB-1836-4077-98DF-ED54B8EAB797}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D44069DB-1836-4077-98DF-ED54B8EAB797}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D44069DB-1836-4077-98DF-ED54B8EAB797}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4421AE51-4C6B-43BD-9FCE-135A8870F9AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4421AE51-4C6B-43BD-9FCE-135A8870F9AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4421AE51-4C6B-43BD-9FCE-135A8870F9AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4421AE51-4C6B-43BD-9FCE-135A8870F9AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

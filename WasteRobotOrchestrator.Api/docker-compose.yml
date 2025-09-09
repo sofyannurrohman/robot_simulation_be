@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database (only for ASP.NET)
+  postgres:
+    image: postgres:12.20-alpine3.20
+    container_name: waste-classifier-db
+    environment:
+      POSTGRES_DB: waste_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d waste_db"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+
+volumes:
+  postgres_data:
+    driver: local
